@@ -1,0 +1,1 @@
+import"./chunk-Cipn9wEx.js";import"./chunk-DD7OLzqy.js";import"./chunk-CGylB2X8.js";import"./chunk-TZ0JXr84.js";import"./chunk-p5tldDx0.js";import"./chunk-B6xm-Nw0.js";import"./chunk-BTV8YT1c.js";import{L as l}from"./main-4EKFF3PX.js";var e=[{path:``,loadComponent:()=>import(`./chunk-BeIXDTHK.js`).then(o=>o.ReportsComponent),canActivate:[l]}];export{e as REPORTS_ROUTES};

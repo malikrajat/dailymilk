@@ -1,0 +1,1 @@
+var o=[{path:``,loadComponent:()=>import(`./chunk-X31nkzjW.js`).then(t=>t.SettingsComponent)}];export{o as SETTINGS_ROUTES};
