@@ -1,0 +1,1 @@
+var r={"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`,"'":`&#39;`};function g(n){return n.replace(/[&<>"']/g,t=>r[t]??t)}export{g as t};

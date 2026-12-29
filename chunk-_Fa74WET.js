@@ -1,0 +1,1 @@
+import"./chunk-Cw2rXSky.js";import"./chunk-DUBbwoWk.js";import"./chunk-AqZ-4NiA.js";import"./chunk-Cx8Ij1pR.js";import"./chunk-BrtrYZ73.js";import"./chunk-gTJD1rmz.js";import"./chunk-B0wjcMWP.js";import{z as l}from"./main-MXLPR6YL.js";var e=[{path:``,loadComponent:()=>import(`./chunk-DJl6OuLq.js`).then(t=>t.MilkWindowsComponent),canActivate:[l]}];export{e as MILK_WINDOWS_ROUTES};
